@@ -29,4 +29,6 @@ This is synthetic data, not evidence about a real job board. The source/role com
 
 ## Visualization
 
-![Paid vs Unpaid Reply Analysis](paid_vs_unpaid_reply.png)
+The following chart compares response times and no-reply rates for paid and unpaid applications.
+
+![Paid vs Unpaid Reply Analysis](./paid_vs_unpaid_reply.png)
