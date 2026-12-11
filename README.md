@@ -26,3 +26,7 @@ No negative stipends, invalid `steps_done` values, negative reply times, or obse
 
 ## Interpretation cautions
 This is synthetic data, not evidence about a real job board. The source/role combinations have uneven sample sizes; some rates are based on very few applications. The observed association between completing all steps and shortlisting is not causal.
+
+## Visualization
+
+![Paid vs Unpaid Reply Analysis](paid_vs_unpaid_reply.png)
