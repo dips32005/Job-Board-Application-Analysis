@@ -1,0 +1,10 @@
+To: Data team manager
+Subject: July–September 2026 application funnel
+
+Across 1,200 unique applications, referrals had the highest overall hire rate: 10.7 hires per 100 applications (13/121), followed by email at 8.1 (13/160). Referral did not lead every role: it led Design (23.1%) and Marketing (22.2%); search led Data (7.4%) and Finance (2.9%); college led Operations (20.0%); and email led Software (11.4%). Some role/source groups are small, so these rankings are directional.
+
+Applicants completing all four steps were shortlisted at 48.4% (195/403), versus 9.3% (74/797) for those completing 0–3 steps—a 39.1 percentage-point difference. This is an association, not proof that completion causes shortlisting.
+
+Among applications with a recorded reply, paid roles had a 3-day median response time versus 7 days for unpaid roles. No-reply rates were 13.1% (96/734) for paid and 29.6% (138/466) for unpaid, a 16.5-point gap. This is large enough to act on: next month, monitor and follow up on unpaid roles more actively, and test referral promotion selectively in Design and Marketing rather than moving all acquisition spend to referrals.
+
+Cleaning: removed 6 exact duplicate rows; labeled 15 missing sources “unknown”; standardized work_mode capitalization and “On-site” to “on_site”. No invalid step counts, negative stipends/reply times, or impossible hire/interview outcomes were found. The data is synthetic, covers only three months, and blank reply times mean no reply was recorded by the snapshot—not necessarily never. Uneven sample sizes limit confidence.
